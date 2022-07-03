@@ -10,10 +10,12 @@ It follows simple principles of Torghast Follower Farming
 
 3. If there is a Puzzle Chest on that floor, it cannot spawn a recruitable follower.
 
+4. Some submaps of **The Upper Reaches** cannot spawn followers
+
 It helps you by:
 
 1. When you enter the portal to zone into a Torghast wing, it clicks through the menus and queues you for Layer 5.
 
 2. If a Chest is detected nearby, or the Runecarver says something to indicate a follower from another covenant is around, you'll leave the party, teleporting you out, so you can try again.
 
-(2) only works if your game is in English. (its takes a long time to collect all the lines the Runecarver says)
+(2) and (4) only work if your game is in English!!
