@@ -19,3 +19,7 @@ It helps you by:
 2. If a Chest is detected nearby, or the Runecarver says something to indicate a follower from another covenant is around, you'll leave the party, teleporting you out, so you can try again.
 
 (2) and (4) only work if your game is in English!!
+
+Since v9.2-134, if you want to queue for a layer besides layer 5, use: `/tldr-tff #`
+
+eg: `/tldr-tff 4`
